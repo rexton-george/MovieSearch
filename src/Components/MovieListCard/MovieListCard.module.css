@@ -1,0 +1,38 @@
+.card{
+    margin: 20px;
+    padding: 0px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background: linear-gradient(45deg,white,rgb(205, 137, 69),rgb(135, 30, 30));
+    width: 750px;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 4px 4px 5px rgb(111, 99, 99);
+}
+.card img{
+    height: 400px;
+    width: 300px;
+    object-fit:cover;
+    margin-right: 30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: 600;
+
+}
+.card a{
+    background-color: white;
+    padding: 13px;
+    border-radius: 20px;
+    font-weight: 600;
+    color: black;
+}
+.card i{
+    cursor: pointer;
+    position:relative;
+    /* left:   300px; */
+    /* bottom: 10px; */
+    font-size: 22px;
+    font-weight: 1000;
+}

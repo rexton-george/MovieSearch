@@ -1,0 +1,62 @@
+.image{
+    height: 400px;
+    width: 400px;
+    
+}
+
+.homeContainer form{
+    background-color: rgba(255, 228, 196, 0.719);
+    display: flex;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+}
+
+.homeContainer form input{
+    height: 30px;
+    width: 200px;
+    padding-left: 10px;
+    border-radius: 10px 0px 0px 10px;
+    border-style: solid;
+    background-color: white;
+    border-width: 0px;
+    color: rgb(168, 121, 35);
+    font-weight: 600;
+}
+
+.movielistcard{
+    display: flex;
+    justify-content: center;
+}
+
+.homeContainer button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    height: 32px;
+    color: rgb(150, 138, 138);
+    background-color: white ;
+    border-style: solid;
+    border-radius:0px 10px 10px 0px;
+}
+
+@media screen and (width:320px) {
+    .homeContainer form{
+        column-gap: 10px;
+    }
+    .homeContainer form input{
+        height: 20px;
+        width: 150px;
+    }
+    
+}
+
+.favIcon{
+    position: absolute;
+    top: 25px;
+    right: 20px;
+    color: black;
+    font-size: 20px;
+}

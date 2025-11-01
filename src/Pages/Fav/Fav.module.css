@@ -1,0 +1,17 @@
+.FavContainer nav{
+    height: 40px;
+    background-color: rgba(222, 184, 135, 0.692);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.FavContainer nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.FavContainer nav a:hover{
+    cursor: pointer;
+}
